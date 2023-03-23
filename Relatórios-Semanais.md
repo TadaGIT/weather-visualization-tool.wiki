@@ -21,6 +21,7 @@ Link da documentação da ferramenta SeaSurface:
 ### Semana 2 23/03/2023 Reunião de dúvidas presencial.
 
 Relatório :
+Estamos utilizando a branch dev como base para seguir o projeto
 Dúvidas para tirar com o professor:
 * Aonde baixar o arquivo de dados de satélite
 * Obter acesso ao issues do projeto.
