@@ -27,3 +27,10 @@ Dúvidas para tirar com o professor:
 * Obter acesso ao issues do projeto.
 Planejamento da semana: 
 * Conseguir configurar o ambiente de todos os membros do grupo, e começar o desenvolvimento das ferramentas em suas respectivas branches
+
+
+### Semana 3 30/03/2023
+
+Conseguimos identificar as ferramentas do satelite GOES-16 no site da aws, porém ainda não temos acesso ao AWS CONSOLE para usar o "AWSCLI" client da aws.
+Print da tentativa de execução:
+![image](https://user-images.githubusercontent.com/77121121/227740834-d09abda6-1f09-42f5-b50e-9f72788528d2.png)
